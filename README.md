@@ -360,8 +360,8 @@ Both services are defined in one root-level [`render.yaml`](render.yaml) Bluepri
 
 | Service | Source | Context | Deploy trigger |Auto-linked |
 |---|---|---|---|---|
-| [`crop-yield-api`](https://crop-yield-api-xp99.onrender.com/) | `app/backend/Dockerfile` | `app/backend` | `cd_api.yml`, after `ci_api.yml` tests pass |— |
-| [`crop-yield-ui`](https://crop-yield-ui.onrender.com/) | `app/frontend/Dockerfile` | `app/frontend` | `cd_ui.yml`, on push to `app/frontend/**` | `API_URL` resolves automatically from `crop-yield-api`'s deployed hostname via `fromService` |
+| [`crop-yield-api`](https://crop-yield-api-xp99.onrender.com/)| `app/backend/Dockerfile` | `app/backend` | `cd_api.yml`, after `ci_api.yml` tests pass |— |
+| [`crop-yield-ui`](https://crop-yield-ui.onrender.com/)| `app/frontend/Dockerfile` | `app/frontend` | `cd_ui.yml`, on push to `app/frontend/**` | `API_URL` resolves automatically from `crop-yield-api`'s deployed hostname via `fromService` |
 
 Both services have Render's own "Auto-Deploy" setting turned **off**
 (`autoDeploy: false`) — deploys only happen via the CI/CD workflows' deploy
