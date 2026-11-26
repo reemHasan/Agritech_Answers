@@ -6,7 +6,7 @@
 [![CD — UI](https://github.com/reemHasan/Agritech_Answers/actions/workflows/cd_ui.yml/badge.svg)](https://github.com/reemHasan/Agritech_Answers/actions/workflows/cd_ui.yml)
 
 
-**A machine learning system that predicts crop yield and recommends the most profitable crop for a given parcel. Served through a FastAPI backend and a Streamlit interface, built from raw data to a deployed, CI/CD-automated application.**
+**A machine learning system that predicts crop yield and recommends the highest-yielding crop for a given parcel. Served through a FastAPI backend and a Streamlit interface, built from raw data to a deployed, CI/CD-automated application.**
 
 ---
 
